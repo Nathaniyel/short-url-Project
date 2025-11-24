@@ -1,0 +1,56 @@
+roject uses React (Vite) for frontend and Node.js + Express + MongoDB for backend.
+
+Install dependencies in both frontend and backend before running.
+
+Start backend first, then start frontend.
+
+Add the correct MongoDB URL inside .env file.
+
+Backend Notes
+
+Uses nanoid to generate unique short IDs.
+
+Redirect handled through:
+
+GET /:short
+
+Each redirect increments the clicks count in the database.
+
+QR Codes generated using the qrcode package.
+
+API returns:
+
+short link
+
+full URL
+
+QR image (Base64 string)
+
+Frontend Notes
+
+Axios used for API communication.
+
+Displays shortened link + QR Code.
+
+Supports Tailwind CSS or individual CSS.
+
+Ensure API base URL matches backend:
+http://localhost:3000
+
+cd backend
+npm install
+npm run dev
+
+cd frontend
+npm install
+npm start
+
+Deployment Notes
+
+Deploy backend to Render 
+
+Deploy frontend to Vercel 
+
+Replace localhost URLs with your deployed backend URL.
+
+Use MongoDB Atlas in production.
